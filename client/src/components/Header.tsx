@@ -38,15 +38,15 @@ export function Header() {
         <nav className="hidden md:flex items-center gap-6">
           {navItems.map((item) => (
             <Link key={item.href} href={item.href}>
-              <a
-                className={`text-sm font-medium transition-colors hover:text-primary ${
+              <span
+                className={`text-sm font-medium transition-colors hover:text-primary cursor-pointer ${
                   isActive(item.href)
                     ? "text-primary"
                     : "text-foreground/80"
                 }`}
               >
                 {item.label}
-              </a>
+              </span>
             </Link>
           ))}
         </nav>
@@ -86,16 +86,16 @@ export function Header() {
           <nav className="container py-4 flex flex-col gap-3">
             {navItems.map((item) => (
               <Link key={item.href} href={item.href}>
-                <a
+                <span
                   onClick={() => setMobileMenuOpen(false)}
-                  className={`block py-2 px-4 rounded-md text-sm font-medium transition-colors ${
+                  className={`block py-2 px-4 rounded-md text-sm font-medium transition-colors cursor-pointer ${
                     isActive(item.href)
                       ? "bg-primary/10 text-primary"
                       : "text-foreground/80 hover:bg-muted"
                   }`}
                 >
                   {item.label}
-                </a>
+                </span>
               </Link>
             ))}
           </nav>

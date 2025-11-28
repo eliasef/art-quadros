@@ -53,3 +53,6 @@
 - [x] Testes vitest para routers de produtos
 - [x] Testes vitest para routers de carrinho
 - [x] Testes vitest para routers de checkout
+
+## Bugs
+- [x] Corrigir erro de <a> aninhado no Header (Link dentro de <a>)
